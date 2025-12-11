@@ -14,4 +14,3 @@ ple title netflix
 ## Un diagramme de classe
 
 
-```mermaid
