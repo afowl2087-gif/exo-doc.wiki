@@ -4,9 +4,8 @@ Welcome to the exo-doc wiki!
 [[Ma page de démo]]
 ### Titre de niveau 3
 
-
 ```mermaid
-ple title netflix
+pie title netflix
           "Time spent looking for movie" : 90
           "Time spent watching it" : 10
 ```
