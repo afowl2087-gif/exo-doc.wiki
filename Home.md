@@ -7,8 +7,8 @@ Welcome to the exo-doc wiki!
 
 ```mermaid
 ple title netflix
-              "Time spent looking for movie" : 90
-              "Time spent watching it" : 10
+          "Time spent looking for movie" : 90
+          "Time spent watching it" : 10
 ```
 
 ## Un diagramme de classe
