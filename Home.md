@@ -1,7 +1,7 @@
 Welcome to the exo-doc wiki!
 
 ## Titre de niveau 2
-
+[[Ma page de démo]]
 ### Titre de niveau 3
 
 
