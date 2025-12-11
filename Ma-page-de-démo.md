@@ -1,3 +1,4 @@
+```mermaid
 timeline
     title History of Social Media Platform
     2002 : LinkedIn
